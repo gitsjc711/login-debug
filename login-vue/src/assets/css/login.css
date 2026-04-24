@@ -1,0 +1,127 @@
+/* 全局背景渐变 */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  font-family: "Microsoft YaHei", sans-serif;
+}
+
+/* 登录卡片 */
+.login-container {
+  width: 420px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 登录标题装饰 */
+.login-container h2 {
+  color: #333;
+  margin: 0 0 25px 0;
+  font-size: 24px;
+  font-weight: 600;
+  position: relative;
+}
+.login-container h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  margin: 10px auto 0;
+  border-radius: 3px;
+}
+
+/* 表单项 */
+.form-item {
+  margin: 20px 0;
+  text-align: left;
+  position: relative;
+}
+.form-item label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+}
+.form-item input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+/* 输入框聚焦样式 */
+.form-item input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* 验证码区域 */
+.captcha-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.captcha-wrap input {
+  flex: 1;
+}
+.captcha-img {
+  width: 100px;
+  height: 44px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid #e0e0e0;
+  transition: transform 0.2s ease;
+}
+.captcha-img:hover {
+  transform: scale(1.02);
+}
+
+/* 登录按钮 */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+.login-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+.login-btn:active {
+  transform: translateY(0);
+}
+
+/* 错误提示 */
+.error-tip {
+  color: #f56c6c;
+  font-size: 13px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* 底部版权 */
+.login-footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #999;
+}
